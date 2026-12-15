@@ -1,0 +1,23 @@
+name: starstorm-web
+services:
+  dashboard-api:
+    build: ../starstorm-api
+    environment:
+      MONGO_URI: mongodb://mongo:27017
+      MONGO_DATABASE: starstorm
+      ARCHIVE_DIR: /archive
+      MODEL_DIR: /model
+      CORS_ORIGINS: http://localhost:4173,http://127.0.0.1:4173
+    volumes:
+      - ../starstorm-pipeline/data:/archive:ro
+      - ../starstorm-pipeline/data/models/all-MiniLM-L6-v2:/model:ro
+    networks: [default, pipeline]
+  dashboard:
+    build: .
+    depends_on: [dashboard-api]
+    ports:
+      - "127.0.0.1:4173:80"
+networks:
+  pipeline:
+    external: true
+    name: starstorm_default

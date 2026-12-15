@@ -1,0 +1,74 @@
+﻿.trace,
+.trace .card {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.trace p {
+  font-size: 14px;
+  line-height: 1.65;
+  color: #555971;
+}
+.trace pre {
+  max-height: 390px;
+  overflow: auto;
+  font:
+    13px/1.6 Consolas,
+    monospace;
+  color: #303456;
+  background: #f6f7fc;
+  padding: 16px;
+  border-radius: 12px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.trace .tools {
+  display: flex;
+  gap: 12px;
+  align-items: end;
+  flex-wrap: wrap;
+}
+.trace label {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+.trace label:nth-child(2) {
+  flex: 1 1 270px;
+}
+.trace select {
+  min-width: 0;
+  width: 100%;
+  text-overflow: ellipsis;
+}
+.trace select,
+.trace button {
+  height: 42px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1px solid #dedfeb;
+}
+.trace button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.trace .purple {
+  background: #5844cd;
+  color: white;
+}
+.fieldline {
+  display: grid;
+  grid-template-columns: 1fr 24px 1fr;
+  align-items: center;
+  border-bottom: 1px solid #ececf5;
+  padding: 11px 0;
+  font-size: 14px;
+}
+.fieldline strong {
+  color: #5743ba;
+}
+.trace summary {
+  cursor: pointer;
+  padding: 10px 0;
+}

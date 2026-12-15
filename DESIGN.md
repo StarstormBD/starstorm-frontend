@@ -1,0 +1,2 @@
+# Design B
+Use design/dashboard.png as the visual reference. Slim floating white navigation rail, lavender focus and strong violet selection, cool gray canvas, Plus Jakarta Sans, lightweight Lucide icons, rounded surfaces, green positive status. Motion communicates changes in rank. Provide reduced motion, labels and keyboard alternatives. The two other sheets are directional mockups. Use API measurements for all figures.
