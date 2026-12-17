@@ -21,6 +21,7 @@ import {
   ListTree,
   Workflow,
   Target,
+  Gauge,
   Search,
   PanelLeft,
   Menu,
@@ -66,6 +67,7 @@ const routes = [
     "Accuracy lab",
     lazy(() => import("./Analytics").then((m) => ({ default: m.Accuracy }))),
   ],
+  ["/stress-test", Gauge, "Stress test", lazy(() => import("./StressTest"))],
   [
     "/collections",
     Database,
